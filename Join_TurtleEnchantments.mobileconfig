@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>Join TurtleEnchantments</string>
+			<key>Precomposed</key>
+			<false/>
+			<key>URL</key>
+			<string>https://kameniki.github.io/beijing-visuals/</string>
+			<key>PayloadDescription</key>
+			<string>Adds a removable Web Clip to the Home Screen.</string>
+			<key>PayloadDisplayName</key>
+			<string>Join TurtleEnchantments</string>
+			<key>PayloadIdentifier</key>
+			<string>lol.unnamed.webclip.turtleenchantments</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>C921A00F-4E8B-41C0-8924-A62D79C5AB90</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDisplayName</key>
+	<string>Join TurtleEnchantments</string>
+	<key>PayloadIdentifier</key>
+	<string>lol.unnamed.profile.turtleenchantments</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>46D93A5D-B862-4EFC-B5A4-200CD0F7BC19</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
